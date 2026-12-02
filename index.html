@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Alessio Aretano — Endurance Athlete</title>
 <meta name="description" content="Alessio Aretano — endurance athlete & runner. Links, partner codes and where to follow the journey." />
-<meta name="theme-color" content="#131313" />
+<meta name="theme-color" content="#121411" />
 <link rel="canonical" href="https://alessioaretano.com/" />
 
 <!-- Open Graph / Twitter -->
@@ -39,15 +39,15 @@
 
 <style>
   :root {
-    --surface: #131313;
-    --surface-tile: rgba(19, 19, 19, 0.45);
-    --accent: #c3ff00;          /* volt green */
-    --accent-ink: #151f00;      /* text on volt button */
-    --blue: #00b3ff;            /* cyber blue */
-    --blue-soft: #8aceff;
-    --blue-ink: #004261;
-    --text: #e5e2e1;
-    --text-muted: #c3caac;
+    /* Brand palette — Ink Black / Chalk Grey / Volt Lime / White */
+    --surface: #121411;         /* Ink Black */
+    --surface-tile: rgba(18, 20, 17, 0.45);
+    --accent: #c3ff00;          /* Volt Lime */
+    --accent-ink: #121411;      /* text on volt button */
+    --chalk: #e6e6df;           /* Chalk Grey */
+    --subtitle: #ffffff;        /* Untertitel */
+    --text: #e6e6df;
+    --text-muted: rgba(230, 230, 223, 0.68);
     --font-head: "Sora", system-ui, sans-serif;
     --font-body: "Inter", system-ui, sans-serif;
     --font-mono: "JetBrains Mono", ui-monospace, monospace;
@@ -158,7 +158,7 @@
     min-width: 0;
     padding: 32px;
     border-radius: var(--radius-card);
-    background: rgba(19, 19, 19, 0.6);
+    background: rgba(18, 20, 17, 0.6);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
     border: 1px solid rgba(255, 255, 255, 0.10);
@@ -216,7 +216,7 @@
     font-weight: 600;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--text-muted);
+    color: var(--subtitle);
     text-align: center;
     max-width: 100%;
     overflow-wrap: break-word;
@@ -265,7 +265,7 @@
   }
   .brand-logo { display: block; flex: none; }
   /* MOOV wordmark painted via mask so it takes the button color (currentColor),
-     blue now, and adapts on hover — same behaviour as the Athletix SVG. */
+     chalk grey now, and adapts on hover — same behaviour as the Athletix SVG. */
   .brand-logo.moov {
     height: 17px;
     width: 57px;
@@ -278,10 +278,10 @@
   .btn-divider { width: 1px; height: 18px; background: currentColor; opacity: .28; flex: none; }
   .btn-ghost {
     background: transparent;
-    color: var(--blue);
-    border: 1px solid var(--blue);
+    color: var(--chalk);
+    border: 1px solid var(--chalk);
   }
-  .btn-ghost:hover { background: var(--blue); color: var(--blue-ink); }
+  .btn-ghost:hover { background: var(--chalk); color: var(--surface); }
 
   /* ---- Stats ---- */
   .stats {
@@ -306,7 +306,7 @@
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--blue-soft);
+    color: var(--subtitle);
     text-align: center;
     line-height: 1.25;
     min-height: 2.5em;
@@ -331,7 +331,7 @@
     color: var(--text-muted);
     transition: color .2s ease, transform .15s ease;
   }
-  .social a:hover { color: var(--blue); }
+  .social a:hover { color: var(--accent); }
   .social a:active { transform: scale(1.12); }
   .social svg { width: 30px; height: 30px; fill: currentColor; }
 
@@ -347,8 +347,8 @@
     font-family: var(--font-mono);
     font-size: 11px;
     letter-spacing: 0.05em;
-    color: var(--blue-soft);
-    opacity: .6;
+    color: var(--chalk);
+    opacity: .5;
     text-align: center;
   }
 
@@ -408,7 +408,7 @@
     font-size: 10px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--blue-soft);
+    color: var(--subtitle);
   }
   .pb-since-value {
     font-family: var(--font-head);
@@ -518,14 +518,14 @@
             <span>Code: ALESSIO10</span>
           </span>
         </a>
-        <a class="btn btn-ghost" href="https://moov-sports.com/" target="_blank" rel="noopener noreferrer" aria-label="MOOV electrolytes — discount code ALESSIO15">
+        <a class="btn btn-ghost" href="https://moov-sports.com/" target="_blank" rel="noopener noreferrer" aria-label="MOOV electrolytes — discount code ALESSIO">
           <span class="btn-inner">
             <span class="btn-brand">
             <span class="brand-logo moov" role="img" aria-label="MOOV"></span>
               <span class="btn-cat">Electrolytes</span>
             </span>
             <span class="btn-divider" aria-hidden="true"></span>
-            <span>Code: ALESSIO15</span>
+            <span>Code: ALESSIO</span>
           </span>
         </a>
       </div>
