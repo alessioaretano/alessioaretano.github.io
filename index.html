@@ -245,13 +245,15 @@
     transition: transform .1s ease, box-shadow .3s ease, background .3s ease, color .3s ease;
   }
   .btn:active { transform: scale(.97); }
-  .btn-ghost-green {
-    background: transparent;
-    color: var(--accent);
-    border: 1px solid var(--accent);
+  /* Partner buttons: filled Chalk Grey, Ink Black text/logo; Volt Lime on hover */
+  .btn-ghost-green, .btn-ghost {
+    background: var(--chalk);
+    color: var(--surface);
+    border: 1px solid var(--chalk);
   }
-  .btn-ghost-green:hover {
+  .btn-ghost-green:hover, .btn-ghost:hover {
     background: var(--accent);
+    border-color: var(--accent);
     color: var(--accent-ink);
     box-shadow: 0 0 24px rgba(195, 255, 0, 0.25);
   }
@@ -265,7 +267,7 @@
   }
   .brand-logo { display: block; flex: none; }
   /* MOOV wordmark painted via mask so it takes the button color (currentColor),
-     chalk grey now, and adapts on hover — same behaviour as the Athletix SVG. */
+     ink black on the chalk fill, and adapts on hover — same behaviour as the Athletix SVG. */
   .brand-logo.moov {
     height: 17px;
     width: 57px;
@@ -276,12 +278,6 @@
   .brand-logo.athletix { height: 25px; width: auto; fill: currentColor; }
   .brand-logo.athletix path { fill: currentColor; }
   .btn-divider { width: 1px; height: 18px; background: currentColor; opacity: .28; flex: none; }
-  .btn-ghost {
-    background: transparent;
-    color: var(--chalk);
-    border: 1px solid var(--chalk);
-  }
-  .btn-ghost:hover { background: var(--chalk); color: var(--surface); }
 
   /* ---- Stats ---- */
   .stats {
